@@ -1,1 +1,5 @@
-
+Date,Ticker,Post_Title,Scenario,Entry,Stop_Loss,Targets,R_R_Ratio,Est_Probability,Link
+2026-12-05,DSGX Swing Trade Blog Pre-Breakout Strength Into Earnings,DSGX Swing Trade Blog Pre-Breakout Strength Into Earnings,Aggressive(pre-earnings / strength),$92.50 – $93.50,$89.00,$100,$105,~4.0%,https://wildswingtrades.blogspot.com/2026/12/dsgx-swing-trade-blog-pre-breakout.html
+2026-12-05,DSGX Swing Trade Blog Pre-Breakout Strength Into Earnings,DSGX Swing Trade Blog Pre-Breakout Strength Into Earnings,Confirmation(breakout above high),$97.00(close > $96.75 + volume),$93.50,$103,$108,~3.6%,https://wildswingtrades.blogspot.com/2026/12/dsgx-swing-trade-blog-pre-breakout.html
+2026-12-05,DSGX Swing Trade Blog Pre-Breakout Strength Into Earnings,DSGX Swing Trade Blog Pre-Breakout Strength Into Earnings,Conservative(pullback to support),$90.50 – $91.50,$87.50,$98,$104,~3.5%,https://wildswingtrades.blogspot.com/2026/12/dsgx-swing-trade-blog-pre-breakout.html
+2026-12-05,DSGX Swing Trade Blog Pre-Breakout Strength Into Earnings,DSGX Swing Trade Blog Pre-Breakout Strength Into Earnings,Tighter Risk(smaller size),$92.75,$90.50,$97,$101,~2.4%,https://wildswingtrades.blogspot.com/2026/12/dsgx-swing-trade-blog-pre-breakout.html
